@@ -4,10 +4,10 @@
 **Github issues Dashboard:**
 * https://github.com/orgs/ATLBitLab/projects/1/views/1
 
-* Architecture diagram: 
+**Architecture diagram: **
 * TBD
 
-* Ideas board: 
+**Ideas board: **
 * TBD
 
 **Abbot in Nostr**
