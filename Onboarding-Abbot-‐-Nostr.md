@@ -5,7 +5,11 @@
 
 # First steps
 **General user**
-* Invite Abbot to your chat (From ATLbitlab): Access ATLbitlab website ......(add screenshot of the ATLbitlab page with options) 
+* Invite Abbot to your chat (From ATLbitlab): 
+** Access Abbot page https://atlbitlab.com/abbot 
+![photo_2023-10-21 18 44 00](https://github.com/ATLBitLab/open-abbot/assets/11640383/7bbf1bc5-1fb5-4bc9-bc4b-2cac8425a4dc)
+
+**  ...... 
 * Send a message to Abbot/ Ask a question: 
 * Stop/Pause Abbot: If you want to stop using Abbot in your chat .....
 * Start Abbot: If you stopped Abbot for any reason and want to start it again ....
