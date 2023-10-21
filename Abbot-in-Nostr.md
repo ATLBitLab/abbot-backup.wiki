@@ -1,4 +1,4 @@
-**Github main page: **
+**Github main page:**
 * https://github.com/ATLBitLab/open-abbot
 
 **Github issues Dashboard:**
