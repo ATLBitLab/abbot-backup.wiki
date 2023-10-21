@@ -6,7 +6,6 @@
 # First steps
 **General user**
 Invite Abbot to your chat (From ATLbitlab): Access ATLbitlab website ......(add screenshot of the ATLbitlab page with options) 
-
 Send a message to Abbot/ Ask a question: 
 Stop/Pause Abbot: If you want to stop using Abbot in your chat .....
 Start Abbot: If you stopped Abbot for any reason and want to start it again ....
