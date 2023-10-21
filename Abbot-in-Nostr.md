@@ -1,8 +1,14 @@
-Github main page: 
+**Github main page: **
 * https://github.com/ATLBitLab/open-abbot
 
-Github issues Dashboard:
+**Github issues Dashboard:**
 * https://github.com/orgs/ATLBitLab/projects/1/views/1
+
+* Architecture diagram: 
+* TBD
+
+* Ideas board: 
+* TBD
 
 **Abbot in Nostr**
 Reference to help understanding Nostr:
@@ -11,5 +17,13 @@ Reference to help understanding Nostr:
 * nip4 (DMs): https://github.com/nostr-protocol/nips/blob/master/04.md
 * nip28 (channels): https://github.com/nostr-protocol/nips/blob/master/28.md
 
-Hackathons:
+**Hackathons:**
 *  Nostrasia Hackathon: https://bolt.fun/project/abbot
+
+
+
+
+
+
+
+
