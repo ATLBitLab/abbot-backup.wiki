@@ -1,5 +1,9 @@
-**Backlog of ideas to implement for Abbot: **
-(**$** Ideas that can be monetized)
+## Summary
+Backlog of ideas to implement for Abbot
+
+## Legend
+**$** = Ideas that can be monetized
+
 ## Basic Functionalities 
 * Abbot to replay only when is tagged 
 * Abbot will provide options for user to OPTOUT
